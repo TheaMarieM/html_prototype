@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPUP-BEU | Incident Logs</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .sidebar-item-active { background-color: rgba(255, 255, 255, 0.1); border-left: 4px solid #facc15; }
+        .card-shadow { box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px 0 rgba(0, 0, 0, 0.03); }
+        .form-input { border: 1px solid #e2e8f0; border-radius: 0.5rem; padding: 0.625rem 1rem; font-size: 0.875rem; transition: all 0.2s; outline: none; background-color: #f8fafc; }
+        .form-input:focus { border-color: #065f46; ring: 2px; ring-color: #065f46; background-color: #fff; }
+    </style>
+</head>
+<body class="bg-gray-50 text-slate-900">
+
+ <aside class="fixed top-0 left-0 h-screen w-64 bg-green-900 text-white z-50 shadow-xl flex flex-col">
+        <div class="p-6 border-b border-green-800">
+            <h1 class="font-bold text-lg tracking-tight uppercase">SPUP-BEU</h1>
+            <p class="text-[10px] text-green-300 font-bold uppercase tracking-widest mt-1">Admin Control Center</p>
+        </div>
+
+        <nav class="flex-1 py-6 space-y-1">
+            <a href="dashboard.html" class="flex items-center gap-3 px-6 py-4 text-sm font-medium text-green-100 hover:bg-green-800 transition-all">
+                <i class="fa-solid fa-chart-line w-5 opacity-70"></i> Dashboard
+            </a>
+            
+            <a href="indicident.html" class="sidebar-active flex items-center gap-3 px-6 py-4 text-sm font-medium transition-all">
+                <i class="fa-solid fa-clipboard-check w-5 text-yellow-400"></i> Incident Records
+            </a>
+
+            <div class="pt-6 pb-2 text-[10px] font-black text-green-400 uppercase tracking-[0.2em] px-6">
+                User Management
+            </div>
+
+            <a href="advisers.html" class="flex items-center gap-3 px-6 py-4 text-sm font-medium text-green-100 hover:bg-green-800 transition-all">
+                <i class="fa-solid fa-user-tie w-5 opacity-70"></i> Adviser Management
+            </a>
+            <a href="parent.html" class="flex items-center gap-3 px-6 py-4 text-sm font-medium text-green-100 hover:bg-green-800 transition-all">
+                <i class="fa-solid fa-users w-5 opacity-70"></i> Parent Registry
+            </a>
+            <a href="student.html" class="flex items-center gap-3 px-6 py-4 text-sm font-medium text-green-100 hover:bg-green-800 transition-all">
+                <i class="fa-solid fa-user-graduate w-5 opacity-70"></i> Student Registry
+            </a>
+        </nav>
+    </aside>
+    <main class="ml-64 min-h-screen pb-12">
+        
+        <header class="bg-white border-b border-gray-200 px-8 py-5 flex justify-between items-center sticky top-0 z-40">
+            <div>
+                <h2 class="text-xl font-bold text-gray-800">Incident Management Logs</h2>
+                <p class="text-xs text-gray-500 font-medium mt-0.5">Record, track, and manage student behavioral cases</p>
+            </div>
+            <div class="flex items-center gap-4">
+                <div class="text-right border-r pr-4 border-gray-100">
+                    <p class="text-xs text-gray-400 font-bold uppercase tracking-wide">System Status</p>
+                    <p class="text-[10px] font-bold text-green-600">Online & Secure</p>
+                </div>
+                <img src="https://ui-avatars.com/api/?name=DC&background=064e3b&color=fff" class="w-10 h-10 rounded-full border border-gray-200" />
+            </div>
+        </header>
+
+        <div class="p-8 max-w-7xl mx-auto space-y-8">
+            
+            <section class="bg-white rounded-2xl border border-gray-200 card-shadow overflow-hidden">
+                <div class="bg-gray-50 px-8 py-4 border-b border-gray-100 flex justify-between items-center">
+                    <h3 class="text-sm font-bold text-gray-700 uppercase tracking-wide">New Incident Entry</h3>
+                    <span class="text-[10px] text-gray-400 font-medium italic">Standardized Reporting Protocol [ISO 25010]</span>
+                </div>
+                
+                <form class="p-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="space-y-4">
+                        <div>
+                            <label class="block text-xs font-bold text-gray-500 uppercase mb-2">Student Name</label>
+                            <input type="text" placeholder="Search student registry..." class="form-input w-full">
+                        </div>
+                        <div class="grid grid-cols-2 gap-3">
+                            <div>
+                                <label class="block text-xs font-bold text-gray-500 uppercase mb-2">Date</label>
+                                <input type="date" class="form-input w-full text-xs">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-gray-500 uppercase mb-2">Time</label>
+                                <input type="time" class="form-input w-full text-xs">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-gray-500 uppercase mb-2">Location of Incident</label>
+                            <input type="text" placeholder="e.g., Canteen, Classroom 10A" class="form-input w-full">
+                        </div>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div>
+                            <label class="block text-xs font-bold text-gray-500 uppercase mb-2">Violation Type (Standardized)</label>
+                            <select class="form-input w-full text-sm">
+                                <option>Select violation...</option>
+                                <option>Tardiness</option>
+                                <option>Bullying (Verbal/Physical)</option>
+                                <option>Inattentiveness</option>
+                                <option>Classroom Disruption</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-gray-500 uppercase mb-2 text-red-500">Mandatory Violation Summary</label>
+                            <textarea rows="4" placeholder="Brief official summary for Principal's approval..." class="form-input w-full resize-none text-sm"></textarea>
+                        </div>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div>
+                            <label class="block text-xs font-bold text-gray-500 uppercase mb-2">Narrative Report (Optional)</label>
+                            <div class="border-2 border-dashed border-gray-200 rounded-xl p-4 text-center hover:border-green-500 transition-colors cursor-pointer bg-gray-50">
+                                <i class="fa-solid fa-camera text-gray-400 mb-2"></i>
+                                <p class="text-[10px] text-gray-500">Click to upload scanned narrative picture</p>
+                            </div>
+                        </div>
+                        <div class="pt-4">
+                            <button class="w-full bg-green-700 hover:bg-green-800 text-white py-3 rounded-xl font-bold text-sm shadow-md transition-all flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-file-export"></i> Process Incident Log
+                            </button>
+                            <p class="text-center text-[10px] text-gray-400 mt-3 px-4">Upon submission, an automated summary report will be generated for the Principal[cite: 254].</p>
+                        </div>
+                    </div>
+                </form>
+            </section>
+
+            <section class="bg-white rounded-2xl border border-gray-200 card-shadow overflow-hidden">
+                <div class="px-8 py-6 flex justify-between items-center border-b border-gray-100">
+                    <div>
+                        <h3 class="font-bold text-gray-800">Master Incident Log</h3>
+                        <p class="text-[10px] text-gray-500">Historical record of all documented cases</p>
+                    </div>
+                    <div class="flex gap-2">
+                        <div class="relative">
+                            <i class="fa-solid fa-magnifying-glass absolute left-3 top-2.5 text-gray-400 text-[10px]"></i>
+                            <input type="text" placeholder="Search by student or adviser..." class="pl-8 pr-4 py-2 bg-gray-50 border border-gray-200 rounded-lg text-[11px] focus:outline-green-600 w-56">
+                        </div>
+                        <button class="px-3 py-2 border border-gray-200 rounded-lg text-[10px] font-bold text-gray-600 hover:bg-gray-50">
+                            <i class="fa-solid fa-download mr-1"></i> Export PDF
+                        </button>
+                    </div>
+                </div>
+
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left">
+                        <thead class="bg-gray-50">
+                            <tr class="text-[10px] font-black uppercase text-gray-400 tracking-widest border-b border-gray-100">
+                                <th class="px-8 py-4">Case ID</th>
+                                <th class="px-8 py-4">Incident Detail</th>
+                                <th class="px-8 py-4">Parties Involved</th>
+                                <th class="px-8 py-4">Reporting Authority</th>
+                                <th class="px-8 py-4">Workflow Status</th>
+                                <th class="px-8 py-4 text-center">Action</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-100">
+                            <tr class="hover:bg-gray-50/50 transition-colors">
+                                <td class="px-8 py-5 text-xs font-mono text-gray-400">#INC-2025-084</td>
+                                <td class="px-8 py-5">
+                                    <p class="text-xs font-bold text-gray-800">Classroom Disruption</p>
+                                    <p class="text-[10px] text-gray-400 mt-0.5">Dec 30, 2025 • Grade 10-A</p>
+                                </td>
+                                <td class="px-8 py-5 text-xs font-medium text-gray-700">Dela Cruz, Juan</td>
+                                <td class="px-8 py-5">
+                                    <p class="text-xs font-medium text-gray-600 leading-none">Mrs. L. Santos</p>
+                                    <span class="text-[9px] text-gray-400 font-bold uppercase tracking-tighter">Classroom Adviser</span>
+                                </td>
+                                <td class="px-8 py-5">
+                                    <span class="inline-flex items-center px-2.5 py-1 rounded-md text-[9px] font-black bg-blue-50 text-blue-600 border border-blue-100 uppercase tracking-tighter">
+                                        <i class="fa-solid fa-circle-dot mr-1 text-[6px]"></i> Submitted for Review
+                                    </span>
+                                </td>
+                                <td class="px-8 py-5 text-center">
+                                    <button class="text-green-700 hover:text-green-900 font-bold text-[10px] uppercase tracking-wider">Manage</button>
+                                </td>
+                            </tr>
+                            <tr class="hover:bg-gray-50/50 transition-colors">
+                                <td class="px-8 py-5 text-xs font-mono text-gray-400">#INC-2025-082</td>
+                                <td class="px-8 py-5">
+                                    <p class="text-xs font-bold text-gray-800">Excessive Tardiness</p>
+                                    <p class="text-[10px] text-gray-400 mt-0.5">Dec 27, 2025 • Grade 9-B</p>
+                                </td>
+                                <td class="px-8 py-5 text-xs font-medium text-gray-700">Magno, Marithea</td>
+                                <td class="px-8 py-5">
+                                    <p class="text-xs font-medium text-gray-600 leading-none">Mr. R. Ramos</p>
+                                    <span class="text-[9px] text-gray-400 font-bold uppercase tracking-tighter">Classroom Adviser</span>
+                                </td>
+                                <td class="px-8 py-5">
+                                    <span class="inline-flex items-center px-2.5 py-1 rounded-md text-[9px] font-black bg-green-50 text-green-700 border border-green-100 uppercase tracking-tighter">
+                                        <i class="fa-solid fa-check-double mr-1 text-[6px]"></i> Done / Closed
+                                    </span>
+                                </td>
+                                <td class="px-8 py-5 text-center">
+                                    <button class="text-green-700 hover:text-green-900 font-bold text-[10px] uppercase tracking-wider">Archive</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </div>
+    </main>
+
+</body>
+</html>

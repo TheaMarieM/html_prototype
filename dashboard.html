@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPUP-BEU | Professional Behavioral Analytics</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .sidebar-item-active { background-color: rgba(255, 255, 255, 0.1); border-left: 4px solid #facc15; }
+        .card-shadow { box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px 0 rgba(0, 0, 0, 0.03); }
+    </style>
+</head>
+<body class="bg-gray-50 text-slate-900">
+
+    <aside class="fixed top-0 left-0 h-screen w-64 bg-green-900 text-white z-50 shadow-xl flex flex-col">
+        <div class="p-6 border-b border-green-800">
+            <h1 class="font-bold text-lg tracking-tight uppercase">SPUP-BEU</h1>
+            <p class="text-[10px] text-green-300 font-bold uppercase tracking-widest mt-1">Admin Control Center</p>
+        </div>
+
+        <nav class="flex-1 py-6 space-y-1">
+            <a href="dashboard.html" class="sidebar-active flex items-center gap-3 px-6 py-4 text-sm font-medium transition-all">
+                <i class="fa-solid fa-chart-line w-5 text-yellow-400"></i> Dashboard
+            </a>
+            <a href="indicident.html" class="flex items-center gap-3 px-6 py-4 text-sm font-medium text-green-100 hover:bg-green-800 transition-all">
+                <i class="fa-solid fa-clipboard-check w-5 opacity-70"></i> Incident Records
+            </a>
+
+            <div class="pt-6 pb-2 text-[10px] font-black text-green-400 uppercase tracking-[0.2em] px-6">
+                User Management
+            </div>
+
+            <a href="advisers.html" class="flex items-center gap-3 px-6 py-4 text-sm font-medium text-green-100 hover:bg-green-800 transition-all">
+                <i class="fa-solid fa-user-tie w-5 opacity-70"></i> Adviser Management
+            </a>
+            <a href="parent.html" class="flex items-center gap-3 px-6 py-4 text-sm font-medium text-green-100 hover:bg-green-800 transition-all">
+                <i class="fa-solid fa-users w-5 opacity-70"></i> Parent Registry
+            </a>
+            <a href="student.html" class="flex items-center gap-3 px-6 py-4 text-sm font-medium text-green-100 hover:bg-green-800 transition-all">
+                <i class="fa-solid fa-user-graduate w-5 opacity-70"></i> Student Registry
+            </a>
+        </nav>
+    </aside>
+    <main class="ml-64 min-h-screen">
+        
+        <header class="bg-white border-b border-gray-200 px-8 py-5 flex justify-between items-center sticky top-0 z-40">
+            <div>
+                <h2 class="text-xl font-bold text-gray-800">Discipline Chairperson Dashboard</h2>
+                <p class="text-xs text-gray-500 font-medium mt-0.5">Welcome back, Administrator</p>
+            </div>
+            <div class="flex items-center gap-6">
+                <button class="bg-green-700 hover:bg-green-800 text-white px-5 py-2.5 rounded-lg text-sm font-semibold transition-all shadow-sm flex items-center gap-2">
+                    <i class="fa-solid fa-plus text-xs"></i> Log New Incident
+                </button>
+                <div class="h-8 w-px bg-gray-200"></div>
+                <div class="flex items-center gap-3">
+                    <div class="text-right">
+                        <p class="text-sm font-bold text-gray-700">D. Chairperson</p>
+                        <p class="text-[10px] text-gray-400 font-bold uppercase tracking-wide">Main Admin</p>
+                    </div>
+                    <div class="w-10 h-10 rounded-full bg-gray-100 border border-gray-200 flex items-center justify-center text-gray-500">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <div class="p-8 max-w-7xl mx-auto">
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                <div class="bg-white p-6 rounded-xl border border-gray-200 card-shadow">
+                    <div class="flex justify-between items-start mb-4">
+                        <p class="text-[11px] font-bold text-gray-400 uppercase tracking-wider">At-Risk Students Detected</p>
+                        <i class="fa-solid fa-triangle-exclamation text-red-500 bg-red-50 p-2 rounded-lg text-xs"></i>
+                    </div>
+                    <div class="flex items-baseline gap-2">
+                        <h4 class="text-3xl font-bold text-gray-900">12</h4>
+                        <span class="text-red-600 text-[10px] font-bold">Action Required</span>
+                    </div>
+                    <p class="text-xs text-gray-400 mt-3 italic leading-relaxed">Early intervention recommended[cite: 269].</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl border border-gray-200 card-shadow">
+                    <div class="flex justify-between items-start mb-4">
+                        <p class="text-[11px] font-bold text-gray-400 uppercase tracking-wider">Common Incident (Q4)</p>
+                        <i class="fa-solid fa-clock text-blue-500 bg-blue-50 p-2 rounded-lg text-xs"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-900">Excessive Tardiness</h4>
+                    <p class="text-xs text-gray-500 mt-2 font-medium">Primary trend in Grade 9 & 10[cite: 268].</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl border border-gray-200 card-shadow">
+                    <div class="flex justify-between items-start mb-4">
+                        <p class="text-[11px] font-bold text-gray-400 uppercase tracking-wider">Pending Approvals</p>
+                        <i class="fa-solid fa-file-signature text-amber-500 bg-amber-50 p-2 rounded-lg text-xs"></i>
+                    </div>
+                    <div class="flex items-baseline gap-2">
+                        <h4 class="text-3xl font-bold text-gray-900">05</h4>
+                        <span class="text-amber-600 text-[10px] font-bold">Awaiting Principal</span>
+                    </div>
+                    <p class="text-xs text-gray-500 mt-3 font-medium">Requires final case closure.</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl border border-gray-200 card-shadow overflow-hidden mb-8">
+                <div class="px-6 py-5 border-b border-gray-100 flex justify-between items-center">
+                    <h3 class="font-bold text-gray-800">Recent Behavioral Incidents</h3>
+                    <div class="flex gap-2">
+                        <div class="relative">
+                            <i class="fa-solid fa-magnifying-glass absolute left-3 top-2.5 text-gray-400 text-xs"></i>
+                            <input type="text" placeholder="Search record..." class="pl-9 pr-4 py-2 border border-gray-200 rounded-lg text-xs focus:ring-1 focus:ring-green-500 outline-none w-64 bg-gray-50">
+                        </div>
+                        <button class="px-4 py-2 border border-gray-200 rounded-lg text-xs font-bold text-gray-600 hover:bg-gray-50">
+                            <i class="fa-solid fa-sliders mr-2"></i> Filters
+                        </button>
+                    </div>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left">
+                        <thead class="bg-gray-50 border-b border-gray-100">
+                            <tr>
+                                <th class="px-6 py-4 text-[10px] font-bold uppercase text-gray-400 tracking-wider">Date/Time</th>
+                                <th class="px-6 py-4 text-[10px] font-bold uppercase text-gray-400 tracking-wider">Student Name</th>
+                                <th class="px-6 py-4 text-[10px] font-bold uppercase text-gray-400 tracking-wider">Violation Type</th>
+                                <th class="px-6 py-4 text-[10px] font-bold uppercase text-gray-400 tracking-wider">Reported By</th>
+                                <th class="px-6 py-4 text-[10px] font-bold uppercase text-gray-400 tracking-wider">Status</th>
+                                <th class="px-6 py-4 text-[10px] font-bold uppercase text-gray-400 tracking-wider">Action</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-100 text-sm">
+                            <tr class="hover:bg-gray-50 transition-colors">
+                                <td class="px-6 py-4 text-gray-500 text-xs">Dec 28, 2025 | 09:15 AM</td>
+                                <td class="px-6 py-4 font-semibold text-gray-800">Dela Cruz, Juan</td>
+                                <td class="px-6 py-4 text-gray-600">Bullying (Verbal)</td>
+                                <td class="px-6 py-4 text-gray-500 italic">Mrs. Santos (Adviser)</td>
+                                <td class="px-6 py-4">
+                                    <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-amber-50 text-amber-700 border border-amber-100 uppercase">Pending Review</span>
+                                </td>
+                                <td class="px-6 py-4">
+                                    <a href="#" class="text-green-700 font-bold text-xs hover:text-green-900 underline underline-offset-4 tracking-tight">View Details</a>
+                                </td>
+                            </tr>
+                            <tr class="hover:bg-gray-50 transition-colors">
+                                <td class="px-6 py-4 text-gray-500 text-xs">Dec 27, 2025 | 02:45 PM</td>
+                                <td class="px-6 py-4 font-semibold text-gray-800">Maria Clara</td>
+                                <td class="px-6 py-4 text-gray-600">Excessive Absences</td>
+                                <td class="px-6 py-4 text-gray-500 italic">Mr. Ramos (Adviser)</td>
+                                <td class="px-6 py-4">
+                                    <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-green-50 text-green-700 border border-green-100 uppercase">Case Closed</span>
+                                </td>
+                                <td class="px-6 py-4">
+                                    <a href="#" class="text-green-700 font-bold text-xs hover:text-green-900 underline underline-offset-4 tracking-tight">View Details</a>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="bg-gray-900 rounded-xl p-8 text-white relative overflow-hidden card-shadow">
+                <div class="relative z-10">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-8 h-8 rounded-lg bg-green-500 flex items-center justify-center text-white text-sm">
+                            <i class="fa-solid fa-lightbulb"></i>
+                        </div>
+                        <h3 class="font-bold text-lg">AI-Driven Intervention Suggestions</h3>
+                    </div>
+                    <div class="max-w-3xl">
+                        <p class="text-green-300 text-[11px] font-bold uppercase tracking-widest mb-1">System Insight: Grade 10 - Section A</p>
+                        <p class="text-gray-300 text-sm leading-relaxed mb-6">
+                            High frequency of verbal bullying detected this quarter. Recommendation: Schedule a <span class="text-white font-semibold underline underline-offset-4 decoration-green-500">"Kindness and Social Ethics"</span> seminar with the Guidance Office[cite: 269].
+                        </p>
+                        <div class="flex gap-4">
+                            <button class="bg-green-600 hover:bg-green-500 text-white px-6 py-2 rounded-lg text-xs font-bold transition-all shadow-lg">Approve Recommendation</button>
+                            <button class="bg-transparent border border-gray-700 hover:bg-gray-800 text-gray-400 px-6 py-2 rounded-lg text-xs font-bold transition-all">Dismiss Suggestion</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="absolute right-0 top-0 w-64 h-full bg-gradient-to-l from-green-500/10 to-transparent"></div>
+            </div>
+
+        </div>
+    </main>
+
+</body>
+</html>
