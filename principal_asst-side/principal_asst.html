@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPUP-BEU | Principal Review</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .sidebar-item-active { background-color: rgba(255, 255, 255, 0.1); border-left: 4px solid #facc15; }
+        .card-shadow { box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); }
+        
+        /* Custom Checkbox Styles for Read-Only View */
+        .custom-checkbox {
+            appearance: none;
+            width: 1rem;
+            height: 1rem;
+            border: 2px solid #cbd5e1;
+            border-radius: 0.25rem;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 0.5rem;
+        }
+        .custom-checkbox.checked {
+            background-color: #15803d;
+            border-color: #15803d;
+        }
+        .custom-checkbox.checked::after {
+            content: '✔';
+            color: white;
+            font-size: 0.6rem;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-slate-900">
+
+   <aside class="fixed top-0 left-0 h-screen w-64 bg-green-900 text-white z-50 shadow-xl flex flex-col">
+        <div class="p-6 border-b border-green-800">
+            <h1 class="font-bold text-lg tracking-tight uppercase">SPUP-BEU</h1>
+            <p class="text-[10px] text-yellow-400 font-bold uppercase tracking-widest mt-1">Principal's Desk</p>
+        </div>
+
+        <nav class="flex-1 py-6 space-y-1">
+            <a href="#" class="flex items-center gap-3 px-6 py-4 text-sm font-medium text-green-100 hover:bg-green-800 transition-all">
+                <i class="fa-solid fa-chart-pie w-5 opacity-70"></i> Overview
+            </a>
+            
+            <a href="#" class="sidebar-item-active flex items-center gap-3 px-6 py-4 text-sm font-medium transition-all">
+                <i class="fa-solid fa-file-signature w-5 text-yellow-400"></i> Incident Reviews
+                <span class="ml-auto bg-red-500 text-white text-[10px] font-bold px-2 py-0.5 rounded-full">3</span>
+            </a>
+
+            <a href="#" class="flex items-center gap-3 px-6 py-4 text-sm font-medium text-green-100 hover:bg-green-800 transition-all">
+                <i class="fa-solid fa-box-archive w-5 opacity-70"></i> Case Archives
+            </a>
+
+            <div class="mt-auto pt-6">
+                <a href="login.html" class="flex items-center gap-3 px-6 py-4 text-sm font-medium text-green-100 hover:bg-green-800 transition-all">
+                    <i class="fa-solid fa-right-from-bracket w-5 opacity-70"></i> Logout
+                </a>
+            </div>
+        </nav>
+
+        <div class="p-4 bg-green-950">
+            <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-lg bg-green-800 flex items-center justify-center text-xs font-bold border border-green-600 text-yellow-500">
+                    PR
+                </div>
+                <div>
+                    <p class="text-xs font-bold">Sr. Principal</p>
+                    <p class="text-[10px] text-green-400">Basic Education Unit</p>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <main class="ml-64 min-h-screen pb-24">
+        <header class="bg-white border-b border-gray-200 px-8 py-4 flex justify-between items-center sticky top-0 z-40 shadow-sm">
+            <div>
+                <div class="flex items-center gap-2">
+                    <span class="bg-red-100 text-red-700 text-[10px] font-bold px-2 py-0.5 rounded border border-red-200 uppercase">Pending Approval</span>
+                    <h2 class="text-lg font-bold text-gray-800">Reviewing Case #2025-089</h2>
+                </div>
+                <p class="text-xs text-gray-500 font-medium mt-0.5">Submitted by Discipline Chair on Jan 05, 2026</p>
+            </div>
+            
+            <div class="flex gap-3">
+                <button class="px-4 py-2 border border-gray-300 bg-white text-gray-600 rounded-lg text-xs font-bold hover:bg-gray-50 transition-colors">
+                    <i class="fa-solid fa-file-pdf mr-1"></i> Export PDF
+                </button>
+                <button class="px-4 py-2 bg-green-700 text-white rounded-lg text-xs font-bold shadow-sm hover:bg-green-800 transition-colors flex items-center gap-2">
+                    <i class="fa-solid fa-check-double"></i> Approve & Close Case
+                </button>
+            </div>
+        </header>
+
+        <div class="p-8 max-w-4xl mx-auto">
+            
+            <div class="bg-white p-8 rounded-none md:rounded-lg border border-gray-300 card-shadow relative">
+                
+                <div class="absolute inset-0 flex items-center justify-center pointer-events-none opacity-[0.03]">
+                    <img src="https://upload.wikimedia.org/wikipedia/en/c/c8/St._Paul_University_Philippines_logo.png" class="w-96 grayscale" alt="Watermark">
+                </div>
+
+                <div class="text-center mb-8 relative z-10">
+                    <div class="flex justify-center mb-3">
+                         <div class="w-12 h-12 bg-green-900 rounded-full flex items-center justify-center text-white font-bold text-xs">LOGO</div>
+                    </div>
+                    <h1 class="font-serif font-bold text-xl text-gray-900">St. Paul University Philippines</h1>
+                    <p class="font-serif text-sm text-gray-600">Tuguegarao City, Cagayan 3500</p>
+                    <div class="mt-4 border-b border-gray-800 w-16 mx-auto mb-2"></div>
+                    <h2 class="font-bold text-sm uppercase tracking-widest text-gray-800">Basic Education Unit</h2>
+                    <p class="text-[10px] font-bold text-gray-500">PAASCU LEVEL III ACCREDITED | ISO CERTIFIED</p>
+                    
+                    <h3 class="mt-6 font-bold text-lg underline decoration-2 underline-offset-4 uppercase">Violation Report</h3>
+                    <p class="text-xs font-bold text-gray-500 mt-1">S.Y. 2025 - 2026</p>
+                </div>
+
+                <div class="grid grid-cols-2 gap-x-8 gap-y-4 mb-6 relative z-10 text-sm border-b-2 border-gray-100 pb-6">
+                    <div class="flex items-end border-b border-gray-300 pb-1">
+                        <span class="font-bold text-gray-600 w-32 shrink-0">Name of Student:</span>
+                        <span class="font-medium text-gray-900 flex-1 ml-2">Dela Cruz, Juan A.</span>
+                    </div>
+                    <div class="flex items-end border-b border-gray-300 pb-1">
+                        <span class="font-bold text-gray-600 w-16 shrink-0">Date:</span>
+                        <span class="font-medium text-gray-900 flex-1 ml-2">January 04, 2026</span>
+                    </div>
+                    <div class="flex items-end border-b border-gray-300 pb-1">
+                        <span class="font-bold text-gray-600 w-32 shrink-0">Grade & Section:</span>
+                        <span class="font-medium text-gray-900 flex-1 ml-2">Grade 10 - St. Luke</span>
+                    </div>
+                    <div class="flex items-end border-b border-gray-300 pb-1">
+                        <span class="font-bold text-gray-600 w-16 shrink-0">Time:</span>
+                        <span class="font-medium text-gray-900 flex-1 ml-2">09:30 AM</span>
+                    </div>
+                </div>
+
+                <div class="mb-6 relative z-10">
+                    <div class="flex items-start">
+                        <span class="font-bold text-gray-700 text-sm w-36 mt-1">Nature of Violation:</span>
+                        <div class="grid grid-cols-2 gap-x-8 gap-y-2">
+                            <div class="flex items-center">
+                                <div class="custom-checkbox"></div>
+                                <span class="text-sm text-gray-500">Category 1 (Minor)</span>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="custom-checkbox checked"></div> <span class="text-sm font-bold text-gray-900">Category 2 (Less Grave)</span>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="custom-checkbox"></div>
+                                <span class="text-sm text-gray-500">Category 3 (Grave)</span>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="custom-checkbox"></div>
+                                <span class="text-sm text-gray-500">Category 4 (Major)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mb-8 relative z-10 bg-gray-50 p-3 rounded border border-gray-200 flex justify-between items-center text-sm">
+                    <span class="text-gray-400">First offense</span>
+                    <span class="font-bold text-red-600 border-b-2 border-red-600">Second offense</span> <span class="text-gray-400">Third offense</span>
+                    <span class="text-gray-400">Fourth offense</span>
+                    <span class="text-gray-400">Fifth offense</span>
+                </div>
+
+                <div class="space-y-6 relative z-10">
+                    
+                    <div>
+                        <label class="block font-bold text-sm text-gray-800 mb-1">Deviation Clause: <span class="font-normal text-gray-500 italic">(Student Handbook)</span></label>
+                        <div class="w-full p-3 bg-gray-50 border-b border-gray-300 text-sm text-gray-800 italic">
+                            "Conduct prejudicial to the good name of the school..." (Section 4.2.1)
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block font-bold text-sm text-gray-800 mb-1">Narration of Facts:</label>
+                        <p class="text-[10px] text-gray-400 mb-2 italic">(Please see attached student's and teacher's narrative reports if available.)</p>
+                        <div class="w-full p-4 bg-white border border-gray-200 rounded text-sm text-gray-700 leading-relaxed shadow-inner h-32 overflow-y-auto">
+                            The student was found loitering outside the campus premises during class hours wearing the school uniform. When approached by the discipline officer, the student initially denied being enrolled but later admitted to cutting classes. This corroborates with the teacher's attendance report marking him absent for the 2nd and 3rd period.
+                        </div>
+                        <div class="mt-2 flex gap-2">
+                             <span class="text-[10px] bg-blue-50 text-blue-600 px-2 py-1 rounded border border-blue-100 flex items-center gap-1 cursor-pointer hover:bg-blue-100">
+                                <i class="fa-solid fa-paperclip"></i> Teacher_Report.pdf
+                             </span>
+                             <span class="text-[10px] bg-blue-50 text-blue-600 px-2 py-1 rounded border border-blue-100 flex items-center gap-1 cursor-pointer hover:bg-blue-100">
+                                <i class="fa-solid fa-paperclip"></i> Student_Explanation.pdf
+                             </span>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block font-bold text-sm text-gray-800 mb-1">Action/s Taken: <span class="font-normal text-gray-500 italic">(Sanction/s stipulated in the Student Handbook)</span></label>
+                        <div class="w-full p-3 bg-red-50 border-l-4 border-red-500 text-sm text-red-900 font-medium">
+                            Mandatory community service (10 hours) and parent conference.
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-8 pt-4">
+                        <div class="border-b border-gray-300 pb-1">
+                            <span class="block text-[10px] font-bold text-gray-400 uppercase">Date of Implementation</span>
+                            <span class="block text-sm font-bold text-gray-800">January 06, 2026</span>
+                        </div>
+                        <div class="border-b border-gray-300 pb-1">
+                            <span class="block text-[10px] font-bold text-gray-400 uppercase">Duration of the Sanction</span>
+                            <span class="block text-sm font-bold text-gray-800">1 Week (Jan 6 - Jan 13)</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="mt-12 pt-8 border-t-2 border-gray-100 relative z-10">
+                    <div class="grid grid-cols-2 gap-y-8 gap-x-12">
+                        
+                        <div>
+                            <p class="text-[10px] font-bold text-gray-400 uppercase mb-1">Parent / Guardian</p>
+                            <div class="flex items-center gap-2 text-green-700 bg-green-50 px-3 py-2 rounded w-fit">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <span class="text-xs font-bold uppercase">Digitally Acknowledged</span>
+                            </div>
+                            <p class="text-[10px] text-gray-400 mt-1">Elena Dela Cruz | Jan 05, 2026</p>
+                        </div>
+
+                        <div>
+                            <p class="text-[10px] font-bold text-gray-400 uppercase mb-1">Student Welfare Chairman</p>
+                            <div class="flex items-center gap-2 text-green-700 bg-green-50 px-3 py-2 rounded w-fit">
+                                <i class="fa-solid fa-signature"></i>
+                                <span class="text-xs font-bold uppercase">Endorsed</span>
+                            </div>
+                            <p class="text-[10px] text-gray-400 mt-1">Mr. R. Santos | Jan 05, 2026</p>
+                        </div>
+
+                        <div class="col-span-2 mt-4 pt-4 border-t border-dashed border-gray-200">
+                             <p class="text-[10px] font-bold text-gray-400 uppercase mb-2">Principal / Asst. Principal Action</p>
+                             
+                             <div class="bg-gray-50 border border-gray-200 p-4 rounded-lg flex justify-between items-center">
+                                <div>
+                                    <p class="text-sm font-bold text-gray-700">Sr. Maria Principal, SPC</p>
+                                    <p class="text-[10px] text-gray-400">Principal - Basic Education Unit</p>
+                                </div>
+                                
+                                <div class="flex gap-2">
+                                    <button class="bg-white border border-gray-300 text-gray-500 hover:text-red-600 hover:border-red-300 px-3 py-1.5 rounded text-[10px] font-bold uppercase transition-colors">
+                                        Return for Revision
+                                    </button>
+                                    <div class="bg-yellow-100 text-yellow-800 border border-yellow-200 px-4 py-1.5 rounded text-[10px] font-bold uppercase flex items-center gap-2">
+                                        <i class="fa-solid fa-hourglass-half"></i> Pending Approval
+                                    </div>
+                                </div>
+                             </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>
