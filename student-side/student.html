@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPUP-BEU | Student Self-Monitoring Portal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #f8fafc; }
+        .nav-gradient { background: linear-gradient(90deg, #064e3b 0%, #053a2c 100%); }
+        .glass-card { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(10px); border: 1px solid rgba(229, 231, 235, 0.5); }
+        .custom-shadow { box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.04), 0 4px 6px -2px rgba(0, 0, 0, 0.02); }
+    </style>
+</head>
+<body class="min-h-screen pb-20">
+
+    <nav class="nav-gradient text-white sticky top-0 z-50 shadow-2xl">
+        <div class="max-w-5xl mx-auto px-8 flex justify-between items-center h-20">
+            <div class="flex items-center gap-4">
+                <div class="w-10 h-10 bg-yellow-400 rounded-xl flex items-center justify-center text-green-900 font-bold shadow-lg">SP</div>
+                <div>
+                    <h1 class="font-bold tracking-tight text-lg leading-none uppercase tracking-tighter">SPUP-BEU</h1>
+                    <span class="text-[10px] text-green-200 uppercase font-semibold tracking-widest">Student Portal</span>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <div class="text-right hidden sm:block">
+                    <p class="text-xs font-bold text-white leading-none mb-1 uppercase tracking-tighter">Dela Cruz, Juan A.</p>
+                    <p class="text-[9px] text-green-200 uppercase font-semibold italic tracking-tighter">Student Account</p>
+                </div>
+                <button class="w-10 h-10 rounded-xl bg-white/10 border border-white/10 flex items-center justify-center text-white hover:bg-yellow-400 hover:text-green-900 transition-all">
+                    <i class="fa-solid fa-circle-user text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-5xl mx-auto px-8 py-10 space-y-8">
+        
+        <header class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div>
+                <h2 class="text-3xl font-extrabold text-slate-800 tracking-tight">My Behavioral Record</h2>
+                <p class="text-sm text-slate-500 mt-2 font-medium italic">Empowering personal growth and accountability </p>
+            </div>
+            <div class="bg-white px-5 py-3 rounded-2xl border border-slate-200 custom-shadow">
+                <p class="text-[10px] font-black text-slate-400 uppercase tracking-widest mb-1 leading-none">Student ID</p>
+                <p class="text-sm font-bold text-slate-700">2025-00124</p>
+            </div>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="bg-white p-8 rounded-[2.5rem] border border-slate-200 custom-shadow flex items-center gap-6">
+                <div class="w-16 h-16 bg-red-50 text-red-600 rounded-2xl flex items-center justify-center text-2xl">
+                    <i class="fa-solid fa-calendar-check"></i>
+                </div>
+                <div>
+                    <p class="text-[11px] font-black text-slate-400 uppercase tracking-widest mb-1">Total Absences</p>
+                    <h4 class="text-4xl font-black text-slate-800">08</h4>
+                    <p class="text-[10px] text-red-500 font-bold mt-1 uppercase tracking-tighter">Attendance monitoring [cite: 260]</p>
+                </div>
+            </div>
+
+            <div class="bg-white p-8 rounded-[2.5rem] border border-slate-200 custom-shadow flex items-center gap-6">
+                <div class="w-16 h-16 bg-amber-50 text-amber-600 rounded-2xl flex items-center justify-center text-2xl">
+                    <i class="fa-solid fa-clock"></i>
+                </div>
+                <div>
+                    <p class="text-[11px] font-black text-slate-400 uppercase tracking-widest mb-1">Total Tardiness</p>
+                    <h4 class="text-4xl font-black text-slate-800">04</h4>
+                    <p class="text-[10px] text-amber-600 font-bold mt-1 uppercase tracking-tighter">Self-reflection goal </p>
+                </div>
+            </div>
+        </div>
+
+        <section class="glass-card rounded-[2.5rem] overflow-hidden custom-shadow bg-white">
+            <div class="bg-slate-50/80 px-10 py-5 border-b border-slate-100 flex justify-between items-center">
+                <h3 class="text-xs font-bold text-slate-500 uppercase tracking-[0.2em]">Sanctions & Interventions</h3>
+                <span class="text-[10px] font-bold text-green-600 bg-green-50 px-3 py-1 rounded-full border border-green-100 uppercase tracking-tighter">Personal Development</span>
+            </div>
+            
+            <div class="overflow-x-auto">
+                <table class="w-full text-left">
+                    <thead class="bg-slate-50/50">
+                        <tr class="text-[10px] font-bold uppercase text-slate-400 tracking-[0.15em] border-b border-slate-100">
+                            <th class="px-10 py-5">Activity / Case ID</th>
+                            <th class="px-10 py-5">Type</th>
+                            <th class="px-10 py-5">Status</th>
+                            <th class="px-10 py-5 text-right">Completion Date</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-100">
+                        <tr class="hover:bg-green-50/40 transition-colors">
+                            <td class="px-10 py-6">
+                                <p class="text-sm font-bold text-slate-800">Counseling Session</p>
+                                <p class="text-[9px] text-slate-400 font-mono tracking-tighter">REF: #INT-2025-012</p>
+                            </td>
+                            <td class="px-10 py-6">
+                                <span class="text-[11px] font-medium text-slate-600 italic">Intervention </span>
+                            </td>
+                            <td class="px-10 py-6">
+                                <span class="px-3 py-1 bg-blue-50 text-blue-700 rounded-lg text-[9px] font-black border border-blue-100 uppercase tracking-tighter">Scheduled</span>
+                            </td>
+                            <td class="px-10 py-6 text-right text-xs text-slate-400 font-medium italic">
+                                TBD
+                            </td>
+                        </tr>
+                        <tr class="hover:bg-green-50/40 transition-colors">
+                            <td class="px-10 py-6">
+                                <p class="text-sm font-bold text-slate-800">Reflection Paper Submission</p>
+                                <p class="text-[9px] text-slate-400 font-mono tracking-tighter">REF: #SAN-2025-005</p>
+                            </td>
+                            <td class="px-10 py-6">
+                                <span class="text-[11px] font-medium text-slate-600 italic">Sanction </span>
+                            </td>
+                            <td class="px-10 py-6">
+                                <span class="px-3 py-1 bg-green-50 text-green-700 rounded-lg text-[9px] font-black border border-green-100 uppercase tracking-tighter">Completed</span>
+                            </td>
+                            <td class="px-10 py-6 text-right text-xs text-slate-400 font-medium italic">
+                                Dec 20, 2025
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="px-10 py-6 bg-slate-900 text-white flex flex-col md:flex-row md:items-center justify-between gap-6">
+                <div class="flex items-center gap-3">
+                    <i class="fa-solid fa-leaf text-yellow-400 text-lg"></i>
+                    <p class="text-[11px] font-medium leading-relaxed">
+                        Responsible choices today build a healthier and more supportive future[cite: 52]. Use this data to reflect on your journey.
+                    </p>
+                </div>
+                <button class="bg-green-600 hover:bg-green-500 px-6 py-2.5 rounded-xl text-[10px] font-black uppercase tracking-widest transition-all shadow-lg active:scale-95">
+                    <i class="fa-solid fa-hands-holding-child mr-2"></i> Request Support
+                </button>
+            </div>
+        </section>
+
+        <div class="flex items-center justify-center gap-3 p-4 opacity-60">
+            <i class="fa-solid fa-user-shield text-slate-400 text-sm"></i>
+            <p class="text-[10px] text-slate-400 font-bold uppercase tracking-[0.1em]">
+                Read-only profile: behavioral narratives are restricted for privacy.
+            </p>
+        </div>
+    </main>
+
+</body>
+</html>

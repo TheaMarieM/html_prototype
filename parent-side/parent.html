@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPUP-BEU | Parent Portal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #f8fafc; }
+        .nav-gradient { background: linear-gradient(90deg, #064e3b 0%, #053a2c 100%); }
+        .glass-card { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(10px); border: 1px solid rgba(229, 231, 235, 0.5); }
+        .custom-shadow { box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.04), 0 4px 6px -2px rgba(0, 0, 0, 0.02); }
+    </style>
+</head>
+<body class="min-h-screen pb-20">
+
+    <nav class="nav-gradient text-white sticky top-0 z-50 shadow-2xl">
+        <div class="max-w-5xl mx-auto px-8 flex justify-between items-center h-20">
+            <div class="flex items-center gap-4">
+                <div class="w-10 h-10 bg-yellow-400 rounded-xl flex items-center justify-center text-green-900 font-bold shadow-lg">SP</div>
+                <div>
+                    <h1 class="font-bold tracking-tight text-lg leading-none uppercase tracking-tighter">SPUP-BEU</h1>
+                    <span class="text-[10px] text-green-200 uppercase font-semibold tracking-widest">Parent Portal</span>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <div class="text-right hidden sm:block">
+                    <p class="text-xs font-bold text-white leading-none mb-1 uppercase tracking-tighter">Dela Cruz, Elena S.</p>
+                    <p class="text-[9px] text-green-200 uppercase font-semibold italic tracking-tighter">Authorized Guardian</p>
+                </div>
+                <button class="w-10 h-10 rounded-xl bg-white/10 border border-white/10 flex items-center justify-center text-white hover:bg-yellow-400 hover:text-green-900 transition-all">
+                    <i class="fa-solid fa-circle-user text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-5xl mx-auto px-8 py-10 space-y-8">
+        
+        <header class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div>
+                <h2 class="text-3xl font-extrabold text-slate-800 tracking-tight">Child's Progress Overview</h2>
+                <p class="text-sm text-slate-500 mt-2 font-medium">Monitoring for: <span class="text-green-700 font-bold px-2 py-0.5 bg-green-50 rounded-lg">Juan A. Dela Cruz</span></p>
+            </div>
+            <div class="bg-white px-5 py-3 rounded-2xl border border-slate-200 custom-shadow">
+                <p class="text-[10px] font-black text-slate-400 uppercase tracking-widest mb-1 leading-none">Grade & Section</p>
+                <p class="text-sm font-bold text-slate-700">Grade 10 - Section St. Luke</p>
+            </div>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="bg-white p-8 rounded-[2.5rem] border border-slate-200 custom-shadow flex items-center gap-6">
+                <div class="w-16 h-16 bg-red-50 text-red-600 rounded-2xl flex items-center justify-center text-2xl">
+                    <i class="fa-solid fa-calendar-xmark"></i>
+                </div>
+                <div>
+                    <p class="text-[11px] font-black text-slate-400 uppercase tracking-widest mb-1">Total Absences</p>
+                    <h4 class="text-4xl font-black text-slate-800">08</h4>
+                    <p class="text-[10px] text-red-500 font-bold mt-1 uppercase tracking-tighter">Monitored for intervention</p>
+                </div>
+            </div>
+
+            <div class="bg-white p-8 rounded-[2.5rem] border border-slate-200 custom-shadow flex items-center gap-6">
+                <div class="w-16 h-16 bg-amber-50 text-amber-600 rounded-2xl flex items-center justify-center text-2xl">
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+                </div>
+                <div>
+                    <p class="text-[11px] font-black text-slate-400 uppercase tracking-widest mb-1">Total Tardiness</p>
+                    <h4 class="text-4xl font-black text-slate-800">04</h4>
+                    <p class="text-[10px] text-amber-600 font-bold mt-1 uppercase tracking-tighter">Requires self-reflection</p>
+                </div>
+            </div>
+        </div>
+
+        <section class="glass-card rounded-[2.5rem] overflow-hidden custom-shadow bg-white">
+            <div class="bg-slate-50/80 px-10 py-5 border-b border-slate-100 flex justify-between items-center">
+                <h3 class="text-xs font-bold text-slate-500 uppercase tracking-[0.2em]">Communication Inbox</h3>
+                <span class="text-[10px] font-bold text-green-600 bg-green-50 px-3 py-1 rounded-full border border-green-100 uppercase tracking-tighter">School Notifications</span>
+            </div>
+            
+            <div class="p-4 space-y-4">
+                <div class="flex items-start gap-5 p-6 hover:bg-slate-50 rounded-3xl transition-colors border border-transparent hover:border-slate-200">
+                    <div class="w-12 h-12 bg-green-100 text-green-700 rounded-2xl flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-envelope-open-text"></i>
+                    </div>
+                    <div class="flex-1">
+                        <div class="flex justify-between items-start">
+                            <h4 class="text-sm font-bold text-slate-800">Prompt for Personal Visit</h4>
+                            <span class="text-[10px] font-bold text-slate-400">Dec 30, 2025</span>
+                        </div>
+                        <p class="text-xs text-slate-500 mt-2 leading-relaxed italic">
+                            "A behavioral incident involving your child has been recorded. To ensure confidentiality and proper intervention, please visit the Discipline Office at your earliest convenience to discuss the details." 
+                        </p>
+                    </div>
+                </div>
+
+                <hr class="border-slate-50 mx-6">
+
+                <div class="flex items-start gap-5 p-6 hover:bg-slate-50 rounded-3xl transition-colors border border-transparent hover:border-slate-200">
+                    <div class="w-12 h-12 bg-blue-100 text-blue-700 rounded-2xl flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-bullhorn"></i>
+                    </div>
+                    <div class="flex-1">
+                        <div class="flex justify-between items-start">
+                            <h4 class="text-sm font-bold text-slate-800">Quarterly Attendance Summary</h4>
+                            <span class="text-[10px] font-bold text-slate-400">Dec 15, 2025</span>
+                        </div>
+                        <p class="text-xs text-slate-500 mt-2 leading-relaxed italic">
+                            "Your child's attendance record for the current quarter has been finalized and is now available for review." 
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="px-10 py-6 bg-slate-900 text-white">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+                    <div class="flex items-center gap-3">
+                        <i class="fa-solid fa-handshake text-yellow-400"></i>
+                        <p class="text-[11px] font-medium leading-relaxed">
+                            This portal encourages **accountability** and **collaborative communication** to support your child's personal growth[cite: 291, 292].
+                        </p>
+                    </div>
+                    <button class="bg-white/10 hover:bg-white/20 px-6 py-2.5 rounded-xl text-[10px] font-black uppercase tracking-widest transition-all">
+                        Contact Office
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <div class="flex items-center justify-center gap-3 p-4 opacity-60">
+            <i class="fa-solid fa-shield-halved text-slate-400 text-sm"></i>
+            <p class="text-[10px] text-slate-400 font-bold uppercase tracking-[0.1em]">
+                Specific disciplinary details are restricted to protect student confidentiality[cite: 259, 264].
+            </p>
+        </div>
+    </main>
+
+</body>
+</html>
